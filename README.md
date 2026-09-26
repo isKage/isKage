@@ -10,7 +10,7 @@ Here are some ideas to get you started:
 - 🚀 I am passionate about intersection of Statistics and Machine Learning & Deep Learning, as well as AI Agent Development.
 - 🤔 My research focuses on applying machine learning principles to enhance the performance of artificial intelligence systems. In parallel, I am also exploring the development of AI agent capable of leveraging large language models (LLMs) to autonomously accomplish complex tasks.
 - 💬 Here are some personal notes: [Deep Learning (PyTorch)](https://github.com/isKage/pytorch-notes), [Data Structure and Algorithms](https://github.com/isKage/dsa-notes), [R Programming](https://github.com/isKage/r-notes) and [SQL](https://github.com/isKage/sql-notes).
-- 📫 How to reach me: You can email at [GMail](mailto:kageshu211@gmail.com), or contact me at [Zhihu](https://www.zhihu.com/people/iskage).
+- 📫 How to reach me: You can email at [mail](mailto:iskage@126.com), or contact me at [Zhihu](https://www.zhihu.com/people/iskage).
 
 Welcome to visit my Blog [isKage`Blog](https://blog.iskage.online/)
 
@@ -33,9 +33,9 @@ Welcome to visit my Blog [isKage`Blog](https://blog.iskage.online/)
 </table> -->
 
 
-
+<!--
 ![isKage's Github Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=isKage&theme=github-compact)
-
+-->
 <!--
 | GitHub Stats | Top Languages |
 |-------------|--------------|
